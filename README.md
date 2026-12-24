@@ -19,6 +19,8 @@ Casablanca handles ~65% of Morocco's foreign trade. Its landside crisis has five
 | Peak waits | Up to 12 hours for trucks |
 | Throughput | ~2,800 → ~900 containers/day |
 
+> **Honesty note:** the crisis figures here come from Moroccan press and social-media coverage of October 2026, not from an audited port dataset. They are shown as *reported* figures to motivate the demo, and should be checked against the port operator's own data before any business case relies on them.
+
 You can't pour concrete fast enough. You can automate the check.
 
 ## The ROI math
@@ -217,6 +219,20 @@ Every citation was verified to exist before being listed:
 4. Edge deployment (Jetson / on-prem) for sub-second latency
 5. ANPR camera presets per gate lane
 
+## Work with us
+
+GateWatch is part of a suite of port-operations tools built around the Port of Casablanca: truck appointments
+([TAS](https://github.com/eliem08/tas-casablanca)), gate automation ([GateWatch](https://github.com/eliem08/gatewatch)),
+berth and yard planning ([BerthWise](https://github.com/eliem08/berthwise)), a digital twin
+([PortTwin](https://github.com/eliem08/porttwin)), and a unified platform demo ([Port Ops](https://github.com/eliem08/port-ops-mvp)).
+
+It is offered to port authorities, terminal operators and logistics integrators as a **paid pilot**: calibration on
+your own data, integration with your terminal and gate systems, and a measured before/after on your operations.
+[Request a pilot conversation](https://github.com/eliem08/gatewatch/issues/new?title=GateWatch%20pilot&labels=sales).
+
 ## License
 
-MIT — see [LICENSE](LICENSE).
+Proprietary. Copyright (c) 2026 Ilyass Emssaad. The source is published so that prospective customers can evaluate it:
+you may run it for 30 days on test or simulated data. Any other use, including deployment on real port operations,
+needs a written agreement. See [LICENSE](LICENSE). Versions published before this change remain under the MIT licence
+they shipped with.
